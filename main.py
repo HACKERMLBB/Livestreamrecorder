@@ -27,6 +27,33 @@ LINKS = [ "https://chaturbate.com/juanita_tay",
     "https://chaturbate.com/skinny_laura",
     "https://chaturbate.com/aisha_funny",
 "https://www.cam4.com/boby_brown2023",
+""https://www.cam4.com/urmeltingpoint",
+"https://www.cam4.com/yelsha_29",
+"https://www.cam4.com/itastemypee",
+"https://chaturbate.com/xxnewsweetasianxx",
+"https://chaturbate.com/chlooee_",
+"https://chaturbate.com/sexy_butterfly_1",
+"https://chaturbate.com/gotoroom",
+"https://chaturbate.com/hannaasweet",
+"https://chaturbate.com/emily_greco",
+"https://chaturbate.com/megann_williamss",
+"https://chaturbate.com/gabriela_jak_",
+"https://bongacams.com/Natashaa-",
+"https://www.cam4.com/gelai20",
+"https://www.cam4.com/meli_jones69_",
+         "https://www.cam4.com/explodingpussy",
+         "https://bongacams.com/EmySandoval",
+         "https://bongacams.com/marianaxx",
+    "https://bongacams.com/Lexy-tay",
+    "https://www.cam4.com/violet_smileex",
+         "https://bongacams.com/dakotamilf-hot",
+         
+         "https://www.camsoda.com/aliceluna",
+         "https://www.camsoda.com/kinkyhousewifee",
+         "https://www.camsoda.com/yessikabustamante",
+
+"https://bongacams.com/tiny-couple",
+
 
          
          
