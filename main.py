@@ -53,6 +53,16 @@ LINKS = [ "https://chaturbate.com/juanita_tay",
          "https://www.camsoda.com/yessikabustamante",
 
 "https://bongacams.com/tiny-couple",
+         "https://chaturbate.com/annieberlin",
+         "https://chaturbate.com/celestte_evans_1",
+         "https://chaturbate.com/pucca7",
+         "https://chaturbate.com/amelia_lov3",
+         "https://bongacams.com/Pinayslut",
+         "https://bongacams.com/pinaymaniac69",
+         "https://chaturbate.com/_natasha18_",
+         "https://chaturbate.com/_mishelle",
+         
+         
 
 
          
