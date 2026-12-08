@@ -80,6 +80,8 @@ LINKS = [ "https://chaturbate.com/juanita_tay",
          "https://www.cam4.com/agata18_",
          "https://bongacams.com/Meegan",
          "https://bongacams.com/Kendalmiller",
+         "https://www.cam4.com/karla_palacios",
+         "https://www.cam4.com/londrax",
          
          
 
