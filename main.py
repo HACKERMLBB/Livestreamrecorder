@@ -61,6 +61,16 @@ LINKS = [ "https://chaturbate.com/juanita_tay",
          "https://bongacams.com/pinaymaniac69",
          "https://chaturbate.com/_natasha18_",
          "https://chaturbate.com/_mishelle",
+         "https://www.cam4.com/sexyaubrey",
+         "https://www.cam4.com/Ohmysweetlips",
+         "https://www.cam4.com/Hot_liza09",
+         "https://www.cam4.com/mitsybunny",
+         "https://www.cam4.com/Urfantacyjean",
+         "https://www.cam4.com/emilysex_118",
+         "https://www.cam4.com/Madamepearl777",
+         "https://www.cam4.com/mia_xx1",
+         "https://www.cam4.com/Imaray_1_",
+         "https://www.cam4.com/Valen_Rosh",
          
          
 
