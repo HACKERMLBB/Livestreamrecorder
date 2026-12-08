@@ -71,6 +71,15 @@ LINKS = [ "https://chaturbate.com/juanita_tay",
          "https://www.cam4.com/mia_xx1",
          "https://www.cam4.com/Imaray_1_",
          "https://www.cam4.com/Valen_Rosh",
+         "https://www.cam4.com/la_diabla_1",
+         "https://www.cam4.com/AFRODITA_69",
+         "https://www.cam4.com/Tayrasiny",
+         "https://www.cam4.com/Linda_Rouss",
+         "https://www.cam4.com/Tiana_27",
+         "https://www.cam4.com/Melly_whatson",
+         "https://www.cam4.com/agata18_",
+         "https://bongacams.com/Meegan",
+         "https://bongacams.com/Kendalmiller",
          
          
 
